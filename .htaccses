@@ -1,0 +1,12 @@
+Options -Indexes
+
+RewriteEngine On
+
+# Meneruskan header Authorization ke PHP
+RewriteCond %{HTTP:Authorization} ^(.+)
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%1]
+
+# Melindungi file tersembunyi
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>

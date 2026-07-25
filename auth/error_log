@@ -1,0 +1,43 @@
+[24-Jul-2026 05:48:47 UTC] PHP Warning:  require_once(/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php): Failed to open stream: No such file or directory in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 05:48:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/adjixxmy/public_html/pawon_api/auth/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 05:48:49 UTC] PHP Warning:  require_once(/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php): Failed to open stream: No such file or directory in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 05:48:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/adjixxmy/public_html/pawon_api/auth/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 05:48:50 UTC] PHP Warning:  require_once(/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php): Failed to open stream: No such file or directory in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 05:48:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/adjixxmy/public_html/pawon_api/auth/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 05:53:00 UTC] PHP Warning:  require_once(/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php): Failed to open stream: No such file or directory in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 05:53:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/adjixxmy/public_html/pawon_api/auth/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 09:50:24 UTC] PHP Warning:  require_once(/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php): Failed to open stream: No such file or directory in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 09:50:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/adjixxmy/public_html/pawon_api/auth/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 09:50:26 UTC] PHP Warning:  require_once(/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php): Failed to open stream: No such file or directory in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 09:50:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/adjixxmy/public_html/pawon_api/auth/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 09:58:27 UTC] PHP Warning:  require_once(/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php): Failed to open stream: No such file or directory in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 09:58:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/adjixxmy/public_html/pawon_api/auth/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 09:58:32 UTC] PHP Warning:  require_once(/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php): Failed to open stream: No such file or directory in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 09:58:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/adjixxmy/public_html/pawon_api/auth/helpers/cors.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/adjixxmy/public_html/pawon_api/auth/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/adjixxmy/public_html/pawon_api/auth/login.php on line 2
+[24-Jul-2026 23:04:29 UTC] PAWON database error: SQLSTATE[28000] [1045] Access denied for user 'adjixxmy_pawon_db'@'localhost' (using password: YES)
+[24-Jul-2026 23:05:58 UTC] PAWON database error: SQLSTATE[28000] [1045] Access denied for user 'adjixxmy_pawon_db'@'localhost' (using password: YES)
+[24-Jul-2026 23:06:00 UTC] PAWON database error: SQLSTATE[28000] [1045] Access denied for user 'adjixxmy_pawon_db'@'localhost' (using password: YES)
